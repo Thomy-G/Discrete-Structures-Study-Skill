@@ -1,6 +1,6 @@
 # Quiz 2 Simulation 2 — Discrete Structures (89-2197)
 **Lecturer:** Dr. Arnold Filtser  
-**Coverage:** Lectures 5–7, Recitations 5–7, and Homework Assignments 5–7 *(No HW 8)*  
+**Coverage:** Lectures 5–8 (MCQs include Graph Coloring); Open Question strictly from Homework Assignments 5–7 *(No HW 8 open questions)*  
 **Time Limit:** 90 Minutes  
 **Total Points:** 100 Points  
 
@@ -75,19 +75,20 @@ What is the **minimum vertex cover** size $\tau(G)$, and what is the **maximum n
 
 ---
 
-### Question 5 (15 Points) — Complements & Unions of Planar Graphs [HW 07, Q4]
-Let $G_1 = (V, E_1)$ and $G_2 = (V, E_2)$ be two simple **planar graphs** on the same vertex set $V$ with $|V| = 12$.  
-Consider the following two assertions:
-- **(I)** The complement graph $\overline{G_1}$ can still be planar if $G_1$ has very few edges (e.g., if $E_1 = \emptyset$).
-- **(II)** The union graph $G_1 \cup G_2 = (V, E_1 \cup E_2)$ must contain at least one vertex of degree at most $11$.
+### Question 5 (15 Points) — Graph Coloring, Brooks' Theorem & Four-Color Theorem [Lecture 8]
+Let $G = (V, E)$ be a connected simple graph with maximum degree $\Delta(G) = 4$.  
+Consider the following three assertions:
+- **(I)** If $G$ is not isomorphic to $K_5$, then $\chi(G) \le 4$.
+- **(II)** If $G$ is planar and $|V| = 40$, then $G$ must contain an independent set of size at least $10$.
+- **(III)** If $G$ is triangle-free (contains no $K_3$), then $G$ must be $2$-colorable ($\chi(G) \le 2$).
 
-Which of these assertions are **true**?
+Which of these assertions are **always true**?
 
-1. Both (I) and (II) are true.
-2. Only (I) is true.
-3. Only (II) is true.
-4. Neither (I) nor (II) is true.
-5. (II) is true only if $G_1$ and $G_2$ are edge-disjoint.
+1. Only (I)
+2. Only (I) and (II)
+3. Only (II) and (III)
+4. (I), (II), and (III) are all always true.
+5. Only (II)
 6. None of the above answers is correct.
 
 ---
@@ -111,3 +112,4 @@ Let $G = (V, E)$ be a $k$-regular bipartite graph with $k \ge 1$.
 **Prove formally** that $E$ can be decomposed into $k$ pairwise edge-disjoint **perfect matchings**:
 $$E = M_1 \;\dot\cup\; M_2 \;\dot\cup\; \dots \;\dot\cup\; M_k$$
 *(You may use Hall's Marriage Theorem without proving it, but you must explicitly verify Hall's condition).*
+

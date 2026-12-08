@@ -100,6 +100,7 @@ $$G' = (V, M_1 \cup M_2)$$
 
 *(Hint: Analyze the maximum degree in $G'$, characterize the cycles of $G'$, and apply König's Theorem).*
 
+
 ---
 
 #### Part 2 (13 Points) — Girth-Dependent Planar Edge Bound [Homework 7, Question 3(a) & 3(b)]

@@ -1,6 +1,6 @@
 # Quiz 2 Simulation 3 — Discrete Structures (89-2197)
 **Lecturer:** Dr. Arnold Filtser  
-**Coverage:** Lectures 5–7, Recitations 5–7, and Homework Assignments 5–7 *(No HW 8)*  
+**Coverage:** Lectures 5–8 (MCQs include Graph Coloring); Open Question strictly from Homework Assignments 5–7 *(No HW 8 open questions)*  
 **Time Limit:** 90 Minutes  
 **Total Points:** 100 Points  
 
@@ -27,15 +27,15 @@ What is the degree $\deg_G(a)$ of every vertex $a \in A$, and does **Dirac's The
 
 ---
 
-### Question 2 (15 Points) — Hopcroft-Karp Short Augmenting Paths [HW 06, Q2]
-Let $G = (V, E)$ be a simple graph, let $M^*$ be a maximum matching in $G$ of size $|M^*| = 100$, and let $M$ be a matching in $G$ with $|M| < 90$.  
-According to the Hopcroft-Karp short augmenting path theorem (HW 06, Q2), what upper bound does the theorem guarantee on the length (number of edges) of a shortest $M$-augmenting path in $G$?
+### Question 2 (15 Points) — Vertex Coloring & Edge Coloring (Vizing's Theorem) [Lecture 8]
+Consider the Cartesian product graph $G = C_5 \square K_4$ (the product of the $5$-cycle $C_5$ and the complete graph $K_4$).  
+What is the **vertex chromatic number** $\chi(G)$, and what are the possible values of the **edge chromatic index** $\chi'(G)$ guaranteed by **Vizing's Theorem**?
 
-1. At most $15$ edges.
-2. At most $19$ edges.
-3. At most $20$ edges.
-4. At most $21$ edges.
-5. At most $13$ edges.
+1. $\chi(G) = 4$, and $\chi'(G) \in \{5, 6\}$.
+2. $\chi(G) = 7$, and $\chi'(G) \in \{5, 6\}$.
+3. $\chi(G) = 4$, and $\chi'(G) \in \{4, 5\}$.
+4. $\chi(G) = 5$, and $\chi'(G) \in \{5, 6\}$.
+5. $\chi(G) = 12$, and $\chi'(G) \in \{6, 7\}$.
 6. None of the above answers is correct.
 
 ---

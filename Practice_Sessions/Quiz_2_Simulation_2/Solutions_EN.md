@@ -1,6 +1,6 @@
 # Complete Solutions — Quiz 2 Simulation 2
 **Course:** Discrete Structures (89-2197) — Dr. Arnold Filtser  
-**Coverage:** Lectures 5–7, Recitations 5–7, and Homework 5–7 *(No HW 8)*  
+**Coverage:** Lectures 5–8 (MCQs include Graph Coloring); Open Question strictly from Homework 5–7 *(No HW 8 open questions)*  
 **Max Score:** 100 Points (Part A: 75 Points, Part B: 25 Points)
 
 ---
@@ -54,15 +54,13 @@
 
 ---
 
-### Question 5 (15 Points) — Complements & Unions of Planar Graphs [HW 07, Q4]
-**Correct Answer: 3** (`Only (II) is true`).
+### Question 5 (15 Points) — Graph Coloring, Brooks' Theorem & Four-Color Theorem [Lecture 8]
+**Correct Answer: 2** (`Only (I) and (II)`).
 
 #### Detailed Explanation:
-- **(I) is FALSE:** By HW 07, Q4(a), for **every** planar graph $G_1$ with $|V| > 10$ (here $|V| = 12 > 10$), the complement $\overline{G_1}$ is **never planar**!  
-  In fact, if $E_1 = \emptyset$, then $\overline{G_1} = K_{12}$, which has $\binom{12}{2} = 66 > 3(12) - 6 = 30$ edges and is wildly non-planar. In general, $|E_1| + |\overline{E_1}| = \binom{12}{2} = 66$, whereas two planar graphs on 12 vertices can have at most $30 + 30 = 60 < 66$ edges combined.
-- **(II) is TRUE:** By HW 07, Q4(b), $|E_1 \cup E_2| \le |E_1| + |E_2| \le (3n - 6) + (3n - 6) = 6n - 12$.  
-  By the Handshaking Lemma, the average degree is $\frac{2|E_1 \cup E_2|}{n} \le \frac{12n - 24}{n} = 12 - \frac{24}{n} < 12$.  
-  Since degrees are integers, there must exist a vertex of degree at most $11$: $\delta(G_1 \cup G_2) \le 11$.
+- **(I) is TRUE:** By **Brooks' Theorem**, for any connected simple graph $G$, $\chi(G) \le \Delta(G)$ unless $G$ is a complete graph $K_{\Delta+1}$ or an odd cycle (which has $\Delta = 2$). Since $\Delta(G) = 4 \ne 2$, $G$ cannot be an odd cycle. Thus, if $G \not\cong K_5$, Brooks' Theorem guarantees $\chi(G) \le 4$.
+- **(II) is TRUE:** By the **Four-Color Theorem**, every planar graph is $4$-colorable, meaning its vertex set can be partitioned into $4$ independent sets (color classes): $V = V_1 \;\dot\cup\; V_2 \;\dot\cup\; V_3 \;\dot\cup\; V_4$. By the Pigeonhole Principle, at least one color class has size at least $\frac{|V|}{4} = \frac{40}{4} = 10$.
+- **(III) is FALSE:** Being triangle-free ($\omega(G) \le 2$) does **not** imply $\chi(G) \le 2$. A graph is $2$-colorable if and only if it has **no odd cycles** (König's Theorem), not just no triangles. For example, an odd cycle $C_5$ (or a $4$-regular triangle-free non-bipartite graph) has no $K_3$ yet requires at least $3$ colors.
 
 ---
 

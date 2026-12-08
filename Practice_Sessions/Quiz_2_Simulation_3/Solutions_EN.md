@@ -1,6 +1,6 @@
 # Complete Solutions — Quiz 2 Simulation 3
 **Course:** Discrete Structures (89-2197) — Dr. Arnold Filtser  
-**Coverage:** Lectures 5–7, Recitations 5–7, and Homework 5–7 *(No HW 8)*  
+**Coverage:** Lectures 5–8 (MCQs include Graph Coloring); Open Question strictly from Homework 5–7 *(No HW 8 open questions)*  
 **Max Score:** 100 Points (Part A: 75 Points, Part B: 25 Points)
 
 ---
@@ -29,14 +29,18 @@
 
 ---
 
-### Question 2 (15 Points) — Hopcroft-Karp Short Augmenting Paths [HW 06, Q2]
-**Correct Answer: 2** (`At most 19 edges`).
+### Question 2 (15 Points) — Vertex Coloring & Edge Coloring (Vizing's Theorem) [Lecture 8]
+**Correct Answer: 1** (`chi(G) = 4, and chi'(G) in {5, 6}`).
 
 #### Detailed Explanation:
-1. Here $k = |M^*| = 100$, so $\sqrt{k} = 10$ and $k - \sqrt{k} = 90$.
-2. Since $|M| < 90 = k - \sqrt{k}$, the hypothesis of the Hopcroft-Karp short augmenting path theorem (HW 06, Q2) holds.
-3. Therefore, the theorem guarantees the existence of an $M$-augmenting path of length at most:
-   $$2\sqrt{k} - 1 = 2(10) - 1 = 19$$
+1. **Vertex Chromatic Number $\chi(C_5 \square K_4)$:**  
+   - For any Cartesian product of graphs, $\chi(H_1 \square H_2) = \max\{\chi(H_1), \chi(H_2)\}$.
+   - Since $C_5$ is an odd cycle, $\chi(C_5) = 3$. Since $K_4$ is a clique of size $4$, $\chi(K_4) = 4$.
+   - Therefore, $\chi(C_5 \square K_4) = \max\{3, 4\} = 4$.
+2. **Edge Chromatic Index $\chi'(C_5 \square K_4)$:**  
+   - Every vertex $(u, v) \in V(C_5 \square K_4)$ has degree $\deg_{C_5}(u) + \deg_{K_4}(v) = 2 + 3 = 5$, so the maximum degree is $\Delta(G) = 5$.
+   - By **Vizing's Theorem**, for every simple graph $G$, $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
+   - Thus $\chi'(G) \in \{5, 6\}$.
 
 ---
 
